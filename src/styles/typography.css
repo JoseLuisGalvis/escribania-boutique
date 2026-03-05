@@ -1,0 +1,56 @@
+/**
+ * Typography — Cormorant Garamond (display) + DM Sans (body)
+ * Elegant, editorial, refined — fitting for a luxury notarial firm.
+ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 0;
+}
+
+p { margin-bottom: 0; }
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+a:hover { color: var(--color-primary-dark); }
+
+/* Display sizes */
+.display-serif-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6.5vw, 5.5rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.display-serif-lg {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.display-serif-md {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Body sizes */
+.body-lg { font-size: 1.125rem; line-height: 1.75; }
+.body-md { font-size: 1rem;     line-height: 1.7;  }
+.body-sm { font-size: 0.875rem; line-height: 1.65; }
+
+/* Italic serif for quotes */
+.italic-serif {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+}

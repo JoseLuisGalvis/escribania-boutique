@@ -1,0 +1,72 @@
+.legado {
+  background-color: var(--color-navy-mid);
+  padding: var(--space-3xl) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative circles */
+.legado::before,
+.legado::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(200, 136, 42, 0.06);
+  pointer-events: none;
+}
+
+.legado::before {
+  width: 500px;
+  height: 500px;
+  top: -200px;
+  right: -200px;
+}
+
+.legado::after {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  left: -100px;
+}
+
+.quoteIcon {
+  color: rgba(200, 136, 42, 0.35);
+  margin-bottom: 2rem;
+}
+
+.quote {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3.5vw, 2.8rem);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 575px) {
+  .quote { font-size: clamp(1.3rem, 5.5vw, 1.8rem); line-height: 1.5; }
+}
+
+.accentWord {
+  color: var(--color-primary);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.divider {
+  width: 48px;
+  height: 2px;
+  background: var(--color-primary);
+  margin: 0 auto 1.25rem;
+  opacity: 0.6;
+}
+
+.cite {
+  font-style: normal;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.35);
+}

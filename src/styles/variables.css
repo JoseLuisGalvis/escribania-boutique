@@ -1,0 +1,68 @@
+/**
+ * Design Tokens — CSS Custom Properties
+ * Single source of truth for all design values.
+ * KISS: simple variable names, no over-abstraction.
+ */
+
+:root {
+  /* ─── Color Palette ─────────────────────────── */
+  --color-primary:        #c8882a;        /* warm gold-amber — notarial prestige */
+  --color-primary-dark:   #a86e1a;
+  --color-primary-light:  #e0aa55;
+  --color-navy:           #0b1220;        /* deep navy — authority, depth */
+  --color-navy-mid:       #141e35;
+  --color-navy-light:     #1e2d4a;
+  --color-cream:          #faf8f4;        /* warm off-white — refined, not sterile */
+  --color-cream-dark:     #f0ece4;
+  --color-ink:            #1a1a1a;        /* near-black text */
+  --color-ink-muted:      #4a4a5a;
+  --color-ink-light:      #8a8aa0;
+  --color-border:         #e8e4dd;
+  --color-border-dark:    rgba(255,255,255,0.08);
+  --color-white:          #ffffff;
+  --color-success:        #2e7d4f;
+
+  /* ─── Typography ─────────────────────────────── */
+  --font-display:  'Cormorant Garamond', Georgia, serif;  /* elegant, editorial */
+  --font-body:     'DM Sans', system-ui, sans-serif;      /* clean, modern body */
+
+  /* ─── Spacing (8pt grid) ─────────────────────── */
+  --space-xs:   0.5rem;    /*  8px */
+  --space-sm:   1rem;      /* 16px */
+  --space-md:   1.5rem;    /* 24px */
+  --space-lg:   2rem;      /* 32px */
+  --space-xl:   3rem;      /* 48px */
+  --space-2xl:  5rem;      /* 80px */
+  --space-3xl:  7rem;      /* 112px */
+
+  /* ─── Border Radius ──────────────────────────── */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  16px;
+  --radius-xl:  24px;
+  --radius-pill: 9999px;
+
+  /* ─── Shadows ────────────────────────────────── */
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.06);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.14);
+  --shadow-gold: 0 4px 24px rgba(200,136,42,0.20);
+
+  /* ─── Transitions ────────────────────────────── */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-smooth: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ─── Navbar ──────────────────────────────────── */
+  --navbar-height: 72px;
+
+  /* ─── Responsive spacing ─────────────────────── */
+  --section-py-mobile: 4rem;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --navbar-height: 64px;
+    --space-3xl: 4rem;
+  }
+}

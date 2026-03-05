@@ -1,0 +1,230 @@
+/* ── Shared Turnera Styles ── */
+
+.stepLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 0.5rem;
+}
+
+.stepNumber {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+/* ── Service buttons ── */
+.serviceBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-md);
+  color: rgba(255,255,255,0.7);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  text-align: left;
+  min-height: 52px; /* touch target */
+}
+
+.serviceBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-white);
+  background: rgba(200,136,42,0.06);
+}
+
+.serviceBtnActive {
+  border-color: var(--color-primary);
+  background: rgba(200,136,42,0.12);
+  color: var(--color-white);
+}
+
+.serviceBtnArrow {
+  color: var(--color-primary);
+  opacity: 0;
+  transition: opacity var(--transition-fast), transform var(--transition-base);
+}
+
+.serviceBtn:hover .serviceBtnArrow,
+.serviceBtnActive .serviceBtnArrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+/* ── Day grid ── */
+.dayGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 400px) {
+  .dayGrid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.3rem;
+  }
+  .dayNum { font-size: 1.1rem; }
+  .dayLabel { font-size: 0.58rem; }
+}
+
+.dayBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.6rem 0.3rem;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  color: var(--color-ink-muted);
+  min-height: 58px; /* touch target */
+}
+
+.dayBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.dayBtnActive {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white) !important;
+  box-shadow: var(--shadow-gold);
+}
+
+.dayLabel {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.dayNum {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* ── Time grid ── */
+.timeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 576px) {
+  .timeGrid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 360px) {
+  .timeGrid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.timeBtn {
+  padding: 0.65rem 0.25rem;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  min-height: 44px; /* touch target */
+}
+
+.timeBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.timeBtnActive {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white) !important;
+  box-shadow: var(--shadow-gold);
+}
+
+/* ── Confirmation ── */
+.confirmationPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+@media (max-width: 575px) {
+  .confirmationPanel { padding: 1.5rem 0.5rem; }
+  .confirmationTitle { font-size: 1.6rem; }
+}
+
+.confirmationTitle {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-bottom: 0.5rem;
+}
+
+.confirmationSubtitle {
+  color: var(--color-ink-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+  max-width: 300px;
+}
+
+.confirmationDetails {
+  width: 100%;
+  max-width: 340px;
+  background: var(--color-cream-dark);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.confirmationRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.confirmationRow:last-child { border-bottom: none; }
+
+.confirmationRow dt {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-light);
+}
+
+.confirmationRow dd {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin: 0;
+}

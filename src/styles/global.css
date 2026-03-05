@@ -1,0 +1,272 @@
+/**
+ * Global Styles
+ * Resets + base layout + utility overrides over Bootstrap.
+ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden; /* contiene el FAB fixed en iOS/Chrome mobile */
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ─── Scroll offset for fixed navbar ───────────── */
+[id] {
+  scroll-margin-top: calc(var(--navbar-height) + 1.5rem);
+}
+
+/* ─── Bootstrap overrides ───────────────────────── */
+.btn-primary {
+  --bs-btn-bg:           var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg:     var(--color-primary-dark);
+  --bs-btn-hover-border-color: var(--color-primary-dark);
+  --bs-btn-active-bg:    var(--color-primary-dark);
+  --bs-btn-color:        var(--color-white);
+  --bs-btn-hover-color:  var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  box-shadow: var(--shadow-gold);
+  transition: var(--transition-smooth);
+}
+
+.btn-outline-primary {
+  --bs-btn-color:         var(--color-primary);
+  --bs-btn-border-color:  var(--color-primary);
+  --bs-btn-hover-bg:      var(--color-primary);
+  --bs-btn-hover-color:   var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+.btn-ghost:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.45);
+  color: var(--color-white);
+}
+
+/* ─── Section base ───────────────────────────────── */
+.section {
+  padding: var(--space-3xl) 0;
+}
+
+.section--dark {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.section--mid {
+  background-color: var(--color-navy-mid);
+  color: var(--color-white);
+}
+
+.section--cream {
+  background-color: var(--color-cream-dark);
+}
+
+.section--white {
+  background-color: var(--color-white);
+}
+
+/* ─── Section header ──────────────────────────────── */
+.section-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+
+.section-title--light {
+  color: var(--color-white);
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--color-ink-muted);
+  max-width: 580px;
+}
+
+.section-subtitle--light {
+  color: rgba(255,255,255,0.65);
+}
+
+/* ─── Divider accent ──────────────────────────────── */
+.divider-accent {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background-color: var(--color-primary);
+  margin: 1.25rem 0;
+  border: none;
+}
+
+.divider-accent--center {
+  margin: 1.25rem auto;
+}
+
+/* ─── Card base ────────────────────────────────────── */
+.card-elevated {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.card-elevated:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary-light);
+}
+
+.card-dark {
+  background: var(--color-navy-light);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  transition: var(--transition-smooth);
+}
+
+.card-dark:hover {
+  border-color: rgba(200,136,42,0.4);
+}
+
+/* ─── Icon wrapper ────────────────────────────────── */
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background-color: rgba(200,136,42,0.10);
+  color: var(--color-primary);
+  transition: var(--transition-smooth);
+  flex-shrink: 0;
+}
+
+.icon-wrapper:hover,
+.group:hover .icon-wrapper {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* ─── Form inputs ──────────────────────────────────── */
+.form-field {
+  position: relative;
+  margin-bottom: var(--space-md);
+}
+
+.form-label-float {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-ink-light);
+  margin-bottom: 0.5rem;
+}
+
+.form-input-line {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--color-border);
+  padding: 0.6rem 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-ink);
+  outline: none;
+  transition: border-color var(--transition-base);
+}
+
+.form-input-line:focus {
+  border-color: var(--color-primary);
+}
+
+.form-input-line::placeholder {
+  color: var(--color-ink-light);
+  font-weight: 300;
+}
+
+.form-input-line.is-invalid {
+  border-color: #d9534f;
+}
+
+.form-error {
+  font-size: 0.78rem;
+  color: #d9534f;
+  margin-top: 0.3rem;
+}
+
+/* ─── Responsive helpers ───────────────────────────── */
+.container-narrow {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* ─── Image ────────────────────────────────────────── */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ─── Mobile section spacing ───────────────────────── */
+@media (max-width: 767px) {
+  .section {
+    padding: var(--section-py-mobile, 4rem) 0;
+  }
+
+  /* Reduce gap en grids en mobile */
+  .row.g-5 { --bs-gutter-x: 1.5rem; --bs-gutter-y: 2rem; }
+  .row.g-4 { --bs-gutter-x: 1rem;   --bs-gutter-y: 1.5rem; }
+
+  /* Texto centrado en mobile cuando tiene clase text-center-mobile */
+  .text-center-mobile { text-align: center !important; }
+
+  /* Limitar ancho de imagen de sección para no quedar aplastada */
+  .section img { max-height: 340px; object-fit: cover; }
+
+  /* icon-wrapper más compacto en mobile */
+  .icon-wrapper { width: 44px; height: 44px; }
+}
+
+@media (max-width: 575px) {
+  .container, .container-fluid { padding-left: 1.25rem; padding-right: 1.25rem; }
+}
